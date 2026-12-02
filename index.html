@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【1年2学期期末テスト範囲】地理総合 過去問（2025年度 2学期期末）</title>
+<meta name="description" content="地理総合の過去問（2025年度2学期期末）をそのまま解ける演習ページ。答え合わせと解説つき。">
+<style>
+:root{
+  --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --sub:#5b6475; --line:#dde1e8;
+  --accent:#2f6fde; --ok:#1f9d55; --ng:#d64545; --okbg:#e8f7ee; --ngbg:#fdecec;
+  --chip:#eef2f8; --ex:#f3f6fb; --hl:#fff6d6;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#12151b; --card:#1b2028; --ink:#e7eaf0; --sub:#9aa3b2; --line:#2d3440;
+    --accent:#6d9cf0; --ok:#4cc27e; --ng:#f06c6c; --okbg:#173326; --ngbg:#3a1d1f;
+    --chip:#252c37; --ex:#202733; --hl:#3a3420;
+  }
+  img.fig{filter:invert(.88) hue-rotate(180deg); }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.7;font-size:16px}
+header{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line)}
+.bar{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:15px;flex:1;min-width:0}
+.brand small{display:block;font-weight:400;color:var(--sub);font-size:12px}
+.score{font-weight:700;color:var(--accent);font-size:15px;white-space:nowrap}
+nav{max-width:860px;margin:0 auto;padding:0 16px 8px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:999px;padding:3px 11px;font-size:13px}
+nav a.done{background:var(--okbg);color:var(--ok)}
+main{max-width:860px;margin:0 auto;padding:16px}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:16px;font-size:14px;color:var(--sub)}
+.intro b{color:var(--ink)}
+.btn{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 14px;font-size:14px;cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+section.big{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:20px;scroll-margin-top:110px}
+section.big h2{margin:0 0 8px;font-size:18px;display:flex;gap:8px;align-items:baseline}
+section.big h2 .no{display:inline-block;border:2px solid var(--ink);border-radius:4px;padding:0 6px;font-size:15px;line-height:1.4}
+.lead{margin:0 0 10px}
+img.fig{display:block;max-width:100%;height:auto;margin:10px auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+.figs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.tblwrap{overflow-x:auto;margin:8px 0}
+table.t{border-collapse:collapse;font-size:13.5px;margin:0 auto}
+table.t th,table.t td{border:1px solid var(--line);padding:3px 8px;text-align:center;white-space:nowrap}
+table.t th{background:var(--chip);font-weight:700}
+.q{border-top:1px dashed var(--line);padding:12px 0 6px}
+.q:first-of-type{border-top:none}
+.qh{font-weight:700;margin:12px 0 2px}
+.qt{margin:0 0 6px}
+.lbl{font-weight:700;margin-right:4px}
+.stmt{margin:2px 0 2px 1em;font-size:15px}
+.opts{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.opt{min-width:44px;min-height:40px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;font-size:16px;cursor:pointer;font-family:inherit;padding:4px 10px}
+.opt.sel{border-color:var(--accent);background:var(--accent);color:#fff;font-weight:700}
+.opt.right{border-color:var(--ok);background:var(--okbg);color:var(--ok);font-weight:700}
+.opt.wrong{border-color:var(--ng);background:var(--ngbg);color:var(--ng);text-decoration:line-through}
+input.w{font-size:16px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:100%;max-width:260px;font-family:inherit}
+input.w.right{border-color:var(--ok);background:var(--okbg)}
+input.w.wrong{border-color:var(--ng);background:var(--ngbg)}
+.res{display:none;margin:6px 0 4px;padding:10px 12px;border-radius:10px;background:var(--ex);font-size:14.5px}
+.res.show{display:block}
+.res .mk{font-weight:700;margin-right:6px}
+.res .mk.o{color:var(--ok)} .res .mk.x{color:var(--ng)}
+.res .ans{font-weight:700}
+.res .ex{margin-top:4px}
+.note{font-size:12.5px;color:var(--sub)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.secscore{font-weight:700;color:var(--accent)}
+.timeline{font-size:14.5px;margin:6px 0}
+.timeline div{display:flex;gap:8px;padding:2px 0}
+.timeline .y{flex:none;width:52px;color:var(--sub)}
+.box{display:inline-block;border:1px solid var(--ink);padding:0 6px;line-height:1.3;margin:0 2px}
+footer{max-width:860px;margin:0 auto;padding:10px 16px 40px;color:var(--sub);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand">地理総合 過去問<small>【1年2学期期末テスト範囲】2025年度 2学期期末</small></div>
+    <div class="score" id="score">未採点</div>
+  </div>
+  <nav id="nav"></nav>
+</header>
+<main>
+  <div class="intro">
+    <b>使い方：</b>記号はボタンを押して選び、語句・数字は入力欄に書きます。大問ごとの「答え合わせ」で正誤と解説が出ます。<br>
+    答えはこの端末に保存されるので、途中でやめても続きから解けます。地図・グラフは問題用紙をそのまま載せています（書き込みはできるだけ消しました）。
+    <div class="actions">
+      <button class="btn primary" id="gradeAll">全部まとめて答え合わせ</button>
+      <button class="btn" id="resetAll">全部リセット</button>
+    </div>
+  </div>
+  <div id="exam"></div>
+</main>
+<footer>※ 正解は試験の正答一覧に合わせています。統計の順位や国の加盟状況は年によって変わるので、解説では試験当時の状況として説明しています。</footer>
+
+<script>
+/* ---------- 共通の表 ---------- */
+const TF = `<div class="tblwrap"><table class="t"><tr><th></th><th>あ</th><th>い</th><th>う</th><th>え</th></tr><tr><th>ⅰ</th><td>○</td><td>○</td><td>×</td><td>×</td></tr><tr><th>ⅱ</th><td>○</td><td>×</td><td>○</td><td>×</td></tr></table></div>`;
+const AE = ['あ','い','う','え'], AK = ['あ','い','う','え','お','か'], AKU = ['あ','い','う','え','お','か','き','く'];
+function tbl(head, rows){ // rows: [[label, ...cells]]
+  return `<div class="tblwrap"><table class="t"><tr><th></th>${head.map(h=>`<th>${h}</th>`).join('')}</tr>${rows.map(r=>`<tr><th>${r[0]}</th>${r.slice(1).map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+}
+const img = (f, alt, w) => `<img class="fig" src="img/${f}" alt="${alt}" loading="lazy"${w?` style="max-width:min(100%,${w}px)"`:''}>`;
+const pair = (i, ii) => `<div class="stmt">ⅰ）${i}</div><div class="stmt">ⅱ）${ii}</div>`;
+
+/* ---------- 問題データ ----------
+  t:'h' 見出し / t:'c' 記号選択 / t:'w' 記述（a は正解の書き方の配列）
+*/
+const EXAM = [
+{no:1, title:'日本・ロシア（ソ連）の国境', lead:'日本・ロシア(ソ連)の国境について下の地図に関する設問に答えよ。' + img('q1_map.jpg','日本と樺太・千島列島の地図 A〜D',240),
+items:[
+ {t:'h', q:'(1) 次の2つの文章の正誤の組み合わせを下の表のあ〜えの中から選べ。' + TF},
+ {id:'1-1-1', label:'①', q:pair('日露和親条約で<b>A</b>はロシア、<b>B</b>は日本(江戸幕府)領であるとした。','日露和親条約で<b>C</b>はロシア、<b>D</b>は日本(江戸幕府)領であるとした。'), t:'c', o:AE, a:'う',
+  ex:'1854年の日露和親条約では、樺太（A・B）は国境を決めず「両国の人が混じって住む土地」とした → ⅰは×。千島列島は択捉島と得撫島の間を国境とし、得撫島より北（C）がロシア、択捉島より南（D）が日本 → ⅱは○。'},
+ {id:'1-1-2', label:'②', q:pair('1875年(明治8年)の条約で<b>AB</b>はロシア領であるとした。','1875年の条約で<b>CD</b>は日本領であるとした。'), t:'c', o:AE, a:'あ',
+  ex:'1875年の樺太・千島交換条約で、樺太全体（A・B）をロシア領、千島列島（C）を日本領とした。Dはもともと日本領なので「CDは日本領」も正しい → どちらも○。'},
+ {id:'1-1-3', label:'③', q:pair('ポーツマス条約で<b>B</b>が日本からロシアに譲渡された。','ポーツマス条約で<b>C</b>がロシアから日本に譲渡された。'), t:'c', o:AE, a:'え',
+  ex:'ポーツマス条約（1905年、日露戦争の講和条約）では、北緯50度より南の樺太（B）が<b>ロシアから日本へ</b>譲られた。向きが逆なのでⅰは×。Cは1875年からすでに日本領で、この条約とは関係がない → ⅱも×。'},
+ {id:'1-2', label:'(2)', q:'現在日本の地図帳で国別の色が塗られず、白くなっている地域を<b>C以外</b>で1つ選べ。', t:'c', o:['A','B','C','D'], a:'B',
+  ex:'日本はサンフランシスコ平和条約（1951年）で南樺太（B）と千島列島（C）を放棄したが、どこの国に属するかは決まっていない（帰属未定）という立場。だから日本の地図帳では白く表される。Dの北方領土は日本の領土として日本と同じ色で塗られる。'},
+ {id:'1-3', label:'(3)', q:'AとBの境界は北緯何度線が使われているか。数字で答えよ。', t:'w', a:['50'], num:true,
+  ex:'ポーツマス条約で「北緯50度より南の樺太」が日本領になったので、AとBの境は<b>北緯50度</b>。'},
+ {id:'1-4', label:'(4)', q:'Dの最北端の島は次のうちどれか。記号で答えよ。<br>ア.歯舞　イ.色丹　ウ.国後　エ.択捉　オ.得撫', t:'c', o:['ア','イ','ウ','エ','オ'], a:'エ',
+  ex:'北方領土（D）は歯舞群島・色丹島・国後島・択捉島。いちばん北で、いちばん大きいのが<b>択捉島</b>。得撫島は択捉島のさらに北で、Cの千島列島に入る。'},
+]},
+
+{no:2, title:'ヨーロッパの地図（冷戦・GDP・ソ連）', lead:'次の設問に答えよ。',
+items:[
+ {id:'2-1', label:'(1)', q:'東西冷戦時代の「鉄のカーテン」と呼ばれる分断ラインを示しているものを次のあ〜えの中から1つ選べ。' + img('q2_1.jpg','分断ラインの地図 あ〜え'), t:'c', o:AE, a:'い',
+  ex:'チャーチルが「バルト海のシュチェチンからアドリア海のトリエステまで鉄のカーテンが降りている」と言った東西の境目。東ドイツ・ポーランド・チェコスロバキア・ハンガリーなどを東側に入れ、バルカン半島ではギリシャの北を通る<b>い</b>が正しい。'},
+ {id:'2-2', label:'(2)', q:'一人当たりGDPが世界上位10か国に入る国を塗りつぶしたものとして適当なものを次の中から1つ選べ。' + img('q2_2.jpg','塗りつぶし地図 あ〜え'), t:'c', o:AE, a:'あ',
+  ex:'ヨーロッパで一人当たりGDPが世界上位に入るのは、ルクセンブルク・アイルランド・スイス・ノルウェー・アイスランド・デンマークなどの人口の少ない国（金融業・外国企業の誘致・北海油田など）。ドイツ・フランス・イギリスなどの大国はGDPの合計は大きいが、一人当たりでは上位10か国に入らない。'},
+ {id:'2-3', label:'(3)', q:'EU加盟国のうち一人当たりGDPがギリシャ未満の国を塗りつぶしたものとして適当なものを次の中から1つ選べ。' + img('q2_3.jpg','塗りつぶし地図 あ〜え'), t:'c', o:AE, a:'い',
+  ex:'ギリシャより一人当たりGDPが低いのは、2004年以降に加盟した旧東欧の国々（ブルガリア・ルーマニア・クロアチア・ハンガリー・ポーランドなど）。西ヨーロッパの国は入らない。順位は年によって入れ替わるので、試験当時の資料にもとづく答え。'},
+ {id:'2-4', label:'(4)', q:'ソ連時代の国境として適当なものを次のあ〜えの中から1つ選べ。' + img('q2_4.jpg','ソ連・ロシアの国境の地図 あ〜え'), t:'c', o:AE, a:'う',
+  ex:'ソ連は15の共和国の連邦で、バルト3国・ベラルーシ・ウクライナ・モルドバ、コーカサスの3国、中央アジア5か国まで含んでいた。西の国境がバルト海の南からポーランド・ルーマニアとの境を通り、南は中央アジアまで広がる<b>う</b>が正しい。今のロシアの国境（バルト3国やウクライナを含まない）と見分ける。'},
+]},
+
+{no:3, title:'ヨーロッパの地域（語句の組み合わせ）', lead:'次の(1)〜(8)の文章中の( )に入る適語の組み合わせとして正しいものを選び<b>ひらがな</b>の記号で答えよ。<span class="note">（問題用紙では(1)〜(6)まで）</span>',
+items:[
+ {t:'h', q:'(1) フランス・ドイツ国境について。' + tbl(AK, [['①','アルザス','アルザス','ザールラント','ザールラント','バイエルン','バイエルン'],['②','石炭','鉄鉱石','石炭','鉄鉱石','石炭','鉄鉱石']])},
+ {id:'3-1-1', label:'ⅰ）', q:'現在ドイツ領の( ① )州は( ② )の産地であった。', t:'c', o:AK, a:'う',
+  ex:'ドイツ領の<b>ザールラント</b>州（ザール地方）は<b>石炭</b>の産地。'},
+ {id:'3-1-2', label:'ⅱ）', q:'現在フランス領の( ① )地方は( ② )の産地であった。', t:'c', o:AK, a:'い',
+  ex:'フランス領の<b>アルザス</b>（・ロレーヌ）地方は<b>鉄鉱石</b>の産地。ドイツとフランスはこの資源をめぐって何度も争った。その対立をなくすために石炭と鉄鋼を共同で管理したのがECSC（大問7）。'},
+ {t:'h', q:'(2) 現在は沈静化した北アイルランド紛争について、' + tbl(AE, [['①','アイルランド','アイルランド','イングランド','イングランド'],['②','カトリック','プロテスタント','カトリック','プロテスタント']])},
+ {id:'3-2-1', label:'ⅰ）', q:'北アイルランドの多数派は( ① )系( ② )で現状維持を支持していた。', t:'c', o:AE, a:'え',
+  ex:'多数派はイギリス本土から移り住んだ<b>イングランド系（スコットランド系も）のプロテスタント</b>で、イギリスに残ること（現状維持）を支持。'},
+ {id:'3-2-2', label:'ⅱ）', q:'北アイルランドの少数派は( ① )系( ② )で現状に不満を持っていた。', t:'c', o:AE, a:'あ',
+  ex:'少数派は<b>アイルランド系カトリック</b>で、アイルランドとの統一を求めた。1998年の和平合意（ベルファスト合意）で沈静化した。'},
+ {id:'3-3', label:'(3)', q:'ドイツの自動車工業について、ダイムラークライスラー(ベンツ)社の本拠地は( ① )、BMW社は( ② )、フォルクスワーゲンは( ③ )である。' + tbl(AE, [['①','フランクフルト','シュツットガルト','ミュンヘン','ヴォルフスブルク'],['②','ミュンヘン','ミュンヘン','シュツットガルト','フランクフルト'],['③','ベルリン','ヴォルフスブルク','フランクフルト','シュツットガルト']]), t:'c', o:AE, a:'い',
+  ex:'ベンツ（ダイムラー）は<b>シュツットガルト</b>、BMW（バイエルン発動機製造）は<b>ミュンヘン</b>、フォルクスワーゲンは<b>ヴォルフスブルク</b>。フランクフルトは金融の中心（ECBがある）。'},
+ {id:'3-4', label:'(4)', q:'スイスの言語について、ジュネーヴの言語は( ① )語、チューリヒの言語は( ② )語である。' + tbl(AK, [['①','フランス','ドイツ','フランス','スイス','イタリア','ドイツ'],['②','スイス','フランス','ドイツ','ドイツ','ドイツ','イタリア']]), t:'c', o:AK, a:'う',
+  ex:'スイスの公用語はドイツ語・フランス語・イタリア語・ロマンシュ語。西部のジュネーヴは<b>フランス語</b>圏、北部のチューリヒは<b>ドイツ語</b>圏。「スイス語」という言語はない。'},
+ {id:'3-5', label:'(5)', q:'イタリア北部工業の三角地帯について、貿易港は( ① )、フィアット(フェラーリ)社の本拠地は( ② )、イタリア経済の中心都市は( ③ )' + tbl(AK, [['①','トリノ','ミラノ','ジェノヴァ','ナポリ','ミラノ','ナポリ'],['②','ミラノ','ジェノヴァ','トリノ','トリノ','ジェノヴァ','タラント'],['③','ジェノヴァ','ローマ','ミラノ','ローマ','トリノ','ローマ']]), t:'c', o:AK, a:'う',
+  ex:'北部の三角地帯は、港の<b>ジェノヴァ</b>・自動車（フィアット）の<b>トリノ</b>・経済の中心<b>ミラノ</b>を結ぶ地域。ナポリ・タラントは南部。'},
+ {id:'3-6', label:'(6)', q:'第三のイタリアについて、クレモナは( ① )、ボローニャは( ② )、ヴェネツィアは( ③ )産業が盛んである。' + tbl(AK, [['①','鉄鋼','自動車','楽器','ガラス','皮革','楽器'],['②','自動車','食品','ガラス','皮革','楽器','皮革'],['③','食品','鉄鋼','皮革','楽器','ガラス','ガラス']]), t:'c', o:AK, a:'か',
+  ex:'「第三のイタリア」は北部の工業地域と南部の間にある中部〜北東部。中小企業や職人が伝統の技術を生かしている。クレモナは<b>楽器</b>（バイオリン）、ボローニャは<b>皮革</b>、ヴェネツィアは<b>ガラス</b>（ヴェネツィアン・グラス）。'},
+]},
+
+{no:4, title:'資源と農産物の統計', lead:'下記の表のA〜Dにあたる国を次の選択肢から選び記号で答え、X Yには国名(選択肢はない)を答えよ。<br>あ.ロシア　い.アメリカ合衆国　う.中国　え.サウジアラビア　お.アラブ首長国連邦　か.オーストラリア' +
+ `<div class="tblwrap"><table class="t"><tr><th></th><th>金</th><th>ダイヤモンド</th><th>天然ガス</th><th>原油</th><th>トウモロコシ</th><th>小麦</th><th>大麦</th></tr>
+ <tr><th></th><td colspan="4">産出量上位5か国</td><td colspan="3">輸出量上位5か国</td></tr>
+ <tr><th>1位</th><td>A</td><td>C</td><td>D</td><td>C</td><td>ブラジル</td><td>D</td><td>フランス</td></tr>
+ <tr><th>2位</th><td>B</td><td>ボツワナ</td><td>C</td><td>D</td><td>D</td><td>C</td><td>C</td></tr>
+ <tr><th>3位</th><td>C</td><td>コンゴ民主</td><td>イラン</td><td>E</td><td>アルゼンチン</td><td>X</td><td>B</td></tr>
+ <tr><th>4位</th><td>D</td><td>B</td><td>カタール</td><td>A</td><td>Y</td><td>フランス</td><td>アルゼンチン</td></tr>
+ <tr><th>5位</th><td>X</td><td>X</td><td>X</td><td>イラク</td><td>ルーマニア</td><td>B</td><td>Y</td></tr></table></div><p class="note">※原油3位の「E」は問題用紙の表記のまま（設問の対象外）。</p>`,
+items:[
+ {id:'4-A', label:'A', q:'', t:'c', o:AK, a:'う', ex:'金の産出量1位、原油でも上位 → <b>中国</b>。'},
+ {id:'4-B', label:'B', q:'', t:'c', o:AK, a:'か', ex:'金2位、ダイヤモンド4位、小麦・大麦の輸出でも上位 → 鉱産資源と穀物の輸出国<b>オーストラリア</b>。'},
+ {id:'4-C', label:'C', q:'', t:'c', o:AK, a:'あ', ex:'ダイヤモンド1位、天然ガス2位、原油1位、小麦・大麦の輸出2位 → <b>ロシア</b>。'},
+ {id:'4-D', label:'D', q:'', t:'c', o:AK, a:'い', ex:'天然ガス1位（シェールガス）、原油2位、トウモロコシ2位、小麦1位 → <b>アメリカ合衆国</b>。'},
+ {id:'4-X', label:'X', q:'国名を答えよ。', t:'w', a:['カナダ'], ex:'金・ダイヤモンド・天然ガスで5位、小麦の輸出3位 → 資源も小麦も多い<b>カナダ</b>。'},
+ {id:'4-Y', label:'Y', q:'国名を答えよ。', t:'w', a:['ウクライナ'], ex:'トウモロコシ・大麦の輸出で上位 → 黒土（チェルノーゼム）が広がる穀倉地帯の<b>ウクライナ</b>。<br><span class="note">※順位は試験当時の統計による（年によって入れ替わる）。</span>'},
+]},
+
+{no:5, title:'正誤問題（ヨーロッパ・ロシア）', lead:'次の2つの文章の正誤の組み合わせを下の表のあ〜えの中から選べ。' + TF,
+items:[
+ {id:'5-1', label:'①', q:pair('Union・Jackの一番上の赤の十の十字はイングランドのものである。','Union・Jackの一番下の青地に白抜きのXの十字は北アイルランドのものである。'), t:'c', o:AE, a:'い',
+  ex:'赤の十字はイングランド（聖ジョージ）→ ○。青地に白のX（斜めの十字）は<b>スコットランド</b>（聖アンドリュー）→ ×。アイルランド（北アイルランド）は白地に赤のX（聖パトリック）。'},
+ {id:'5-2', label:'②', q:pair('国別GDPでEU加盟国中トップはドイツである。','国別GDP世界上位10か国に、現在のEU加盟国は4ヶ国が入る。'), t:'c', o:AE, a:'い',
+  ex:'GDP（国全体）のEUトップはドイツ → ○。世界上位10か国に入るEU加盟国はドイツ・フランス・イタリアの<b>3か国</b>（イギリスは2020年にEUを離脱）→ ×。'},
+ {id:'5-3', label:'③', q:pair('1人当たりGDPでEU加盟国中トップはドイツである。','1人当たりGDPでアイルランド・アイスランドは日本より上位である。'), t:'c', o:AE, a:'う',
+  ex:'一人当たりGDPのEUトップは<b>ルクセンブルク</b> → ×。アイルランド・アイスランドは日本より上 → ○。'},
+ {id:'5-4', label:'④', q:pair('ウクライナ東部ドンバス地方には、ロシア帝国〜ソ連時代にロシア系住民が多く移住してきている。','ウクライナ東部〜ロシア南部にかけては世界的な穀倉地帯となっている。'), t:'c', o:AE, a:'あ',
+  ex:'ドンバス地方（ドネツ炭田）は炭鉱・工業で発展し、ロシア系住民が多く移り住んだ → ○。ウクライナ〜ロシア南部は黒土地帯で小麦などの穀倉地帯 → ○。'},
+ {id:'5-5', label:'⑤', q:pair('冷戦終了後にはロシアから石油・天然ガスのパイプラインがEU諸国にまで延長された。','現在日本は天然ガスをオーストラリア・マレーシアなどから液化した状態でタンカー搬送している。'), t:'c', o:AE, a:'あ',
+  ex:'冷戦後、ロシアからEUへのパイプラインが延びた → ○。日本は天然ガスを冷やして液体にしたLNG（液化天然ガス）として、オーストラリア・マレーシアなどから専用船で輸入 → ○。'},
+ {id:'5-6', label:'⑥', q:pair('ロシア帝国が不凍港を求めて朝鮮半島・遼東半島支配を狙ったことが日露戦争勃発の一因である。','ロシア帝国が不凍港を求めてバルカン半島支配を狙ったことが第1次世界大戦勃発の一因である。'), t:'c', o:AE, a:'あ',
+  ex:'冬も凍らない港を求めて南に進む「南下政策」。東アジアでは朝鮮・遼東半島をめぐって日露戦争に、バルカン半島ではオーストリアなどと対立して第一次世界大戦につながった → どちらも○。'},
+ {id:'5-7', label:'⑦', q:pair('スイスは金融業が盛んなため1人当たりGDPが世界トップクラスである。','ノルウェーは北海油田の利権などで1人当たりGDPが世界トップクラスである。'), t:'c', o:AE, a:'あ',
+  ex:'スイスは金融業、ノルウェーは北海油田（原油・天然ガス）で、どちらも一人当たりGDPが世界トップクラス → どちらも○。'},
+ {id:'5-8', label:'⑧', q:pair('1人当たりGDPが世界上位10か国中でEUに加盟しているのはルクセンブルクだけである。','1人当たりGDPで比較するとデンマークはイギリスより高い。'), t:'c', o:AE, a:'う',
+  ex:'上位10か国にはルクセンブルクのほか<b>アイルランド</b>などのEU加盟国も入る → ×。デンマークはイギリスより高い → ○。'},
+ {id:'5-9', label:'⑨', q:pair('マンチェスターは産業革命期に貿易港として栄えた。','リバプールは産業革命期に綿織物工業都市として栄えた。'), t:'c', o:AE, a:'え',
+  ex:'逆になっている。マンチェスターは<b>綿工業</b>の都市、リバプールはその綿花の輸入・製品の輸出をする<b>貿易港</b> → どちらも×。'},
+ {id:'5-10', label:'⑩', q:pair('ドイツ最大の貿易港でハンバーグの語源になった都市はフランクフルトである。','マルセイユはイタリア最大の貿易港で小さなソーセージが名物である。'), t:'c', o:AE, a:'え',
+  ex:'ハンバーグの語源はドイツ最大の港<b>ハンブルク</b> → ×（小さなソーセージが名物なのがフランクフルト）。マルセイユは<b>フランス</b>最大の貿易港 → ×。'},
+ {id:'5-11', label:'⑪', q:pair('ドイツのトゥールーズはジェット旅客機メーカーのエアバス社の本拠地である。','ユーロポートはベルギーにあるEU最大の貿易港である。'), t:'c', o:AE, a:'え',
+  ex:'トゥールーズは<b>フランス</b>南部の都市 → ×（エアバスの本拠地なのは正しい）。ユーロポートは<b>オランダ</b>のロッテルダムにある → ×。'},
+]},
+
+{no:6, title:'EUの集合図とグラフ', lead:'次の設問に答えよ。',
+items:[
+ {t:'h', q:'(1) 下の集合図について述べた次の2つの文章の正誤の組み合わせを下の表のあ〜えの中から選べ。' + img('q6_venn.jpg','EU加盟・国境検査廃止国・共通通貨導入国の集合図 ア〜ク',340) + TF},
+ {id:'6-1-1', label:'①', q:pair('イギリスは<b>ク</b>である。','クロアチアは<b>ア</b>である。'), t:'c', o:AE, a:'あ',
+  ex:'集合図は ア＝3つすべて、イ＝EU＋国境検査廃止（シェンゲン）、ウ＝EU＋ユーロ、オ＝EUだけ、カ＝シェンゲンだけ、ク＝どれでもない。イギリスはEUを離脱し、シェンゲンにもユーロにも入っていない → ク ○。クロアチアは2023年にユーロ導入・シェンゲン参加 → ア ○。'},
+ {id:'6-1-2', label:'②', q:pair('ノルウェーは<b>カ</b>である。','アイルランドは<b>ア</b>である。'), t:'c', o:AE, a:'い',
+  ex:'ノルウェーはEUに入っていないがシェンゲン協定には参加 → カ ○。アイルランドはEU加盟・ユーロ導入だがシェンゲンには不参加なので<b>ウ</b> → ×。'},
+ {id:'6-1-3', label:'③', q:pair('ルーマニアは<b>オ</b>である。','ブルガリアは<b>イ</b>である。'), t:'c', o:AE, a:'う',
+  ex:'ルーマニアはEU加盟・ユーロ未導入で、シェンゲンには2025年に完全参加したので<b>イ</b> → オは×。ブルガリアも同じでイ → ○（試験当時）。<br><span class="note">※ブルガリアは2026年1月にユーロを導入したので、今ならアになる。</span>'},
+ {id:'6-1-4', label:'④', q:pair('<b>エ・キ</b>に入る国はない。','デンマークは<b>イ</b>である。'), t:'c', o:AE, a:'あ',
+  ex:'正式にユーロを導入している国はすべてEU加盟国なので、EU外のエ・キに入る国はない → ○。デンマークはEU・シェンゲンに入っているがユーロは導入していない → イ ○。'},
+ {t:'h', q:'(2) 下のA〜Cのグラフは、EU加盟国合計・アメリカ合衆国・中国について、GDP・人口・面積のいずれかを比較したものである。このグラフについて次の設問に答えよ。' + img('q6_graph.jpg','A〜Cの棒グラフ',380)},
+ {id:'6-2-1', label:'①', q:'「面積」を比較したグラフでEUにあたるものをア〜カから1つ選べ。', t:'c', o:['ア','イ','ウ','エ','オ','カ','キ','ク'], a:'ウ',
+  ex:'2本がほぼ同じ高さの<b>A</b>が面積（アメリカ約983万km²・中国約960万km²はほぼ同じ、EUは約410万km²）。いちばん低い<b>ウ</b>がEU。'},
+ {id:'6-2-2', label:'②', q:'「人口」を比較したグラフでEUにあたるものをア〜カから1つ選べ。', t:'c', o:['ア','イ','ウ','エ','オ','カ','キ','ク'], a:'ク',
+  ex:'1本だけ飛び抜けて高い<b>C</b>が人口（中国約14億人）。2番目の<b>ク</b>がEU（約4.5億人）、いちばん低いカがアメリカ（約3.4億人）。'},
+ {id:'6-2-3', label:'③', q:'「GDP」を比較したグラフでEUにあたるものをア〜カから1つ選べ。', t:'c', o:['ア','イ','ウ','エ','オ','カ','キ','ク'], a:'オ',
+  ex:'残る<b>B</b>がGDP。3つとも大きく差が小さいのが特徴。正答は2番目の<b>オ</b>。'},
+]},
+
+{no:7, title:'EUの年表', lead:'次のEUの年表についての設問に答えよ。' +
+ `<div class="timeline">
+ <div><span class="y">1948年</span><span>( 1 )・( 2 )・ベルギーが関税同盟を結成</span></div>
+ <div><span class="y">1952年</span><span>上記3か国にフランス・西ドイツ・( 3 )が加わりECSC(ヨーロッパ<span class="box">a</span>共同体)を結成。</span></div>
+ <div><span class="y">1958年</span><span>ここまでの6ヶ国がEEC(ヨーロッパ経済共同体)を結成</span></div>
+ <div><span class="y">1960年</span><span>( 4 )が中心となって、( 5 )・( 6 )・( 7 )・スウェーデン・スイス・ノルウェーの7か国がEECに対抗するためにEFTA(ヨーロッパ自由貿易連合)を結成</span></div>
+ <div><span class="y">1967年</span><span>ECSCとEECを合体させてヨーロッパ共同体＝<span class="box">b</span>が結成された。</span></div>
+ <div><span class="y">1973年</span><span>オイルショックと呼ばれる世界的経済不況の中で(4)がEFTAを脱退し<span class="box">b</span>に加盟。同時にアイルランドと(5)が<span class="box">b</span>に加盟。ここまでで<span class="box">b</span>加盟国が9ヶ国になった。</span></div>
+ <div><span class="y">1981年</span><span>( 8 )が<span class="box">b</span>に加盟。</span></div>
+ <div><span class="y">1985年</span><span><span class="box">b</span>加盟10ヵ国が(1)の国に集まり、人・物の国境検査を廃止する協定を締結。</span></div>
+ <div><span class="y">1986年</span><span>(6)・スペインが<span class="box">b</span>加盟。</span></div>
+ <div><span class="y">1989年</span><span><span class="box">c</span></span></div>
+ <div><span class="y">1992年</span><span><span class="box">b</span>加盟国が(2)の国境の街に集まり、東欧諸国を加盟させることと、加盟国内の政治統合・通貨統合を確認。</span></div>
+ <div><span class="y">1993年</span><span><span class="box">b</span>加盟12か国でヨーロッパ連合(EU)を結成。</span></div>
+ <div><span class="y">1995年</span><span>スウェーデン・フィンランド・(7)がEUに加盟。</span></div>
+ <div><span class="y">2002年</span><span><span class="box">d</span></span></div>
+ <div><span class="y">2004年</span><span>旧東側諸国の8か国と地中海の2つの島国がEU加盟。</span></div>
+ <div><span class="y">2007年</span><span><span class="box">e</span></span></div>
+ <div><span class="y">2013年</span><span>( 9 )がEU加盟しEU加盟は28ヶ国になった。</span></div>
+ </div>` + img('q7_map.jpg','ヨーロッパの地図 あ〜こ'),
+items:[
+ {t:'h', q:'(1) 文中の(1〜9)に当てはまる国の位置を上の地図のあ〜この中から選べ。'},
+ {id:'7-1-1', label:'1', q:'', t:'c', o:[...AKU,'け','こ'], a:'え', ex:'ベネルクス（ベルギー・オランダ・<b>ルクセンブルク</b>）。1985年のシェンゲン協定はルクセンブルクのシェンゲン村で結ばれた。'},
+ {id:'7-1-2', label:'2', q:'', t:'c', o:[...AKU,'け','こ'], a:'い', ex:'<b>オランダ</b>。1992年のマーストリヒト条約は、オランダ南東部の国境の街マーストリヒトで結ばれた。'},
+ {id:'7-1-3', label:'3', q:'', t:'c', o:[...AKU,'け','こ'], a:'か', ex:'ECSCの原加盟国はフランス・西ドイツ・<b>イタリア</b>・ベネルクス3国の6か国。'},
+ {id:'7-1-4', label:'4', q:'', t:'c', o:[...AKU,'け','こ'], a:'う', ex:'EFTAの中心は<b>イギリス</b>。1973年にEFTAを抜けてECに加盟した。'},
+ {id:'7-1-5', label:'5', q:'', t:'c', o:[...AKU,'け','こ'], a:'あ', ex:'<b>デンマーク</b>。1973年にイギリス・アイルランドと一緒にECに加盟して9か国になった。'},
+ {id:'7-1-6', label:'6', q:'', t:'c', o:[...AKU,'け','こ'], a:'け', ex:'<b>ポルトガル</b>。1986年にスペインと一緒に加盟。'},
+ {id:'7-1-7', label:'7', q:'', t:'c', o:[...AKU,'け','こ'], a:'お', ex:'<b>オーストリア</b>。1995年にスウェーデン・フィンランドと加盟。'},
+ {id:'7-1-8', label:'8', q:'', t:'c', o:[...AKU,'け','こ'], a:'く', ex:'<b>ギリシャ</b>。1981年に加盟。'},
+ {id:'7-1-9', label:'9', q:'', t:'c', o:[...AKU,'け','こ'], a:'き', ex:'<b>クロアチア</b>。2013年に28か国目として加盟（その後イギリスが離脱して27か国）。'},
+ {id:'7-2', label:'(2)', q:'<span class="box">a</span>に入る適語を次の選択肢から1つ選び、記号で答えよ。<br>あ.石炭・鉄鋼　い.石炭・石油　う.鉄鋼・石油　え.石油・天然ガス', t:'c', o:AE, a:'あ',
+  ex:'ECSCは「ヨーロッパ<b>石炭鉄鋼</b>共同体」。独仏が争った石炭と鉄鋼を共同で管理した。'},
+ {id:'7-3', label:'(3)', q:'<span class="box">b</span>に入るアルファベットの略称を答えよ。', t:'w', a:['EC'],
+  ex:'<b>EC</b>（ヨーロッパ共同体）。ECSC・EEC・EURATOM（ヨーロッパ原子力共同体）をまとめたもの。'},
+ {t:'h', q:'(4) <span class="box">c</span><span class="box">d</span><span class="box">e</span>に入る事柄を次の選択肢の中から選び記号で答えよ。<br>あ.ルーマニア・ブルガリアEU加盟　い.東西冷戦終結　う.単一通貨ユーロ導入　え.イギリスEU離脱'},
+ {id:'7-4-c', label:'c', q:'', t:'c', o:AE, a:'い', ex:'1989年、ベルリンの壁が崩れ、マルタ会談で<b>東西冷戦の終結</b>が宣言された。'},
+ {id:'7-4-d', label:'d', q:'', t:'c', o:AE, a:'う', ex:'2002年、<b>ユーロ</b>の紙幣・硬貨が出回り始めた（銀行間の取引では1999年から）。'},
+ {id:'7-4-e', label:'e', q:'', t:'c', o:AE, a:'あ', ex:'2007年、<b>ルーマニア・ブルガリア</b>が加盟。イギリスの離脱（え）は2020年なので年表にない。'},
+]},
+
+{no:8, title:'地中海周辺の地図', lead:'次の地図についての設問に答えよ。' + img('q8_map.jpg','地中海周辺の地図 都市あ〜せ・島ア〜キ・海峡X Y・♣'),
+items:[
+ {t:'h', q:'(1) Xの海峡を矢印の向きで通過するときに、左手に見える◎の都市はどこの国が占有しているか(ⅰ)に答え、右手に見える◎の都市はどこの国が占有しているか(ⅱ)に答えよ。'},
+ {id:'8-1-1', label:'ⅰ）', q:'', t:'w', a:['イギリス','英国','イギリス領'], ex:'Xはジブラルタル海峡。矢印は大西洋から地中海へ東向きなので、左手は北（ヨーロッパ側）。イベリア半島の先の<b>ジブラルタル</b>は<b>イギリス</b>領。'},
+ {id:'8-1-2', label:'ⅱ）', q:'', t:'w', a:['スペイン','スペイン領'], ex:'右手は南（アフリカ側）。モロッコの中にある<b>セウタ</b>は<b>スペイン</b>領。'},
+ {id:'8-2', label:'(2)', q:'Yの海峡を矢印の向きで通過するときに、右手に見える国の国名を答えよ。', t:'w', a:['トルコ'], ex:'Yは黒海と地中海を結ぶボスポラス海峡（イスタンブール）。両岸とも<b>トルコ</b>。'},
+ {id:'8-3', label:'(3)', q:'♣の半島名を答えよ。', t:'w', a:['クリミア半島','クリミア'], ex:'黒海に突き出た<b>クリミア半島</b>。2014年にロシアが一方的に併合した。'},
+ {t:'h', q:'(4) くは1985年に加盟国間の国境検査を撤廃する協定が結ばれた都市である。'},
+ {id:'8-4-1', label:'ⅰ）', q:'この都市名を答えよ。', t:'w', a:['シェンゲン','シェンゲン村'], ex:'<b>シェンゲン</b>（シェンゲン協定）。'},
+ {id:'8-4-2', label:'ⅱ）', q:'この都市がある国名を答えよ。', t:'w', a:['ルクセンブルク','ルクセンブルグ'], ex:'<b>ルクセンブルク</b>。フランス・ドイツとの国境近く。'},
+ {id:'8-5', label:'(5)', q:'きは1992年に単一通貨ユーロ導入、加盟国共通の外交政策を決定した会議が開催された都市である。この都市名を答えよ。', t:'w', a:['マーストリヒト','マーストリヒト条約'], ex:'オランダの<b>マーストリヒト</b>（マーストリヒト条約、1993年にEU発足）。'},
+ {t:'h', q:'(6) ア〜キの島の中でキプロスを示すものを(ⅰ)にマルタを示すものを(ⅱ)に答えよ。'},
+ {id:'8-6-1', label:'ⅰ）', q:'キプロス', t:'c', o:['ア','イ','ウ','エ','オ','カ','キ'], a:'キ', ex:'地中海の東の端、トルコの南にある<b>キ</b>がキプロス。（イ コルシカ島、ウ サルデーニャ島、エ シチリア島、カ クレタ島）'},
+ {id:'8-6-2', label:'ⅱ）', q:'マルタ', t:'c', o:['ア','イ','ウ','エ','オ','カ','キ'], a:'オ', ex:'シチリア島の南の小さな島<b>オ</b>がマルタ。キプロスとマルタが2004年に加盟した「地中海の2つの島国」。'},
+ {t:'h', q:'(7) 地図中のあ〜せの都市の位置、都市の特徴について述べた次の2つの文章の正誤の組み合わせを下の表のあ〜えの中から選べ。' + TF},
+ {id:'8-7-1', label:'①', q:pair('イギリス人にとっての避寒リゾートとして開発されたコートダジュールは<b>お</b>の周辺の海岸である。','アントニオ・ガウディーの建築物が有名な都市は<b>う</b>である。'), t:'c', o:AE, a:'あ',
+  ex:'おはフランスの地中海沿岸（ニース付近）で、コートダジュールの海岸 → ○。うはスペインの<b>バルセロナ</b>（サグラダ・ファミリア）→ ○。'},
+ {id:'8-7-2', label:'②', q:pair('聖ヤコブの遺骸が見つかったことから、カトリックの聖地となっているのは<b>い</b>である。','リアス海岸とは<b>あ</b>の周辺の海岸である。'), t:'c', o:AE, a:'う',
+  ex:'聖地サンティアゴ・デ・コンポステーラはスペイン北西端の<b>あ</b> → いではないので×。スペイン北西部（ガリシア地方）の入り江「リア」がリアス海岸の語源 → ○。'},
+ {id:'8-7-3', label:'③', q:pair('セーヌ川が流れている都市は<b>か</b>である。','エアバス社の本部がある都市は<b>え</b>である。'), t:'c', o:AE, a:'あ',
+  ex:'かは<b>パリ</b>（セーヌ川）→ ○。えはフランス南部の<b>トゥールーズ</b>（エアバス）→ ○。'},
+ {id:'8-7-4', label:'④', q:pair('EU中央銀行があるのは<b>こ</b>である。','ライン川にこの国最大の港があるのは<b>さ</b>である。'), t:'c', o:AE, a:'え',
+  ex:'EU中央銀行（ECB）はドイツの<b>フランクフルト</b>にある → こではないので×。さはフランス内陸のローヌ川沿いの都市で、ライン川沿いではない（フランス最大の港は地中海のマルセイユ）→ ×。'},
+ {id:'8-7-5', label:'⑤', q:pair('<b>せ</b>はドンバス地方の中心都市シャフタールである。','<b>け</b>はバイエルン地方の中心都市のシュツットガルトである。'), t:'c', o:AE, a:'い',
+  ex:'せはウクライナ東部ドンバス地方の中心都市（ドネツク）で、正答一覧では ○ 扱い。<span class="note">（「シャフタール」はドネツクのサッカークラブ名で、都市名としてはドネツク）</span> バイエルン地方の中心都市は<b>ミュンヘン</b>で、シュツットガルトは別の州。けの位置もバイエルン（ドイツ南東部）ではない → ×。'},
+ {id:'8-7-6', label:'⑥', q:pair('<b>し</b>は「第三のイタリア」の中心都市であるボローニャである。','<b>す</b>は南部振興政策で世界最大級の製鉄所がつくられたタラントである。'), t:'c', o:AE, a:'え',
+  ex:'しは地中海に面した港の<b>ジェノヴァ</b>（北部の三角地帯）→ ×。タラントはイタリア半島の南部（かかとの付け根）にあり、半島の西岸にある す ではない → ×。'},
+]},
+
+{no:9, title:'アメリカ合衆国の地図', lead:'次の4枚の地図についての設問に答えよ。',
+items:[
+ {t:'h', q:'(1) 地図1について' + img('q9_map1.jpg','地図1 北アメリカ 経線ア〜オ・緯線A〜C・都市0〜9・X')},
+ {id:'9-1-1', label:'①', q:'ア〜オの経線は10°刻みに引いてあるが、西経100°を示すものを一つ選び記号で答えよ。', t:'c', o:['ア','イ','ウ','エ','オ'], a:'ウ',
+  ex:'西から ア120°・イ110°・<b>ウ100°</b>・エ90°・オ80°。西経100度は年降水量500mmの線とほぼ重なり、西の乾燥した放牧地域と東の湿潤な農業地域の境目。'},
+ {id:'9-1-2', label:'②', q:'A〜Bの緯線は10°刻みに引いてあるが、Aの緯線は北緯何度にあたるか、数字で答えよ。', t:'w', a:['50'], num:true,
+  ex:'Bがサンフランシスコ・ニューヨーク付近を通る北緯40度なので、その北のAは<b>北緯50度</b>（アメリカとカナダの国境の多くは北緯49度で、その少し北）。'},
+ {id:'9-1-3', label:'③', q:'A〜Bの緯線は10°刻みに引いてあるが、Cの緯線は北緯何度にあたるか、数字で答えよ。', t:'w', a:['30'], num:true,
+  ex:'Bの南のCは<b>北緯30度</b>。メキシコ湾岸のヒューストン・ニューオーリンズ付近を通る。'},
+ {id:'9-1-4', label:'④', q:'都市1〜3の数字を、サンフランシスコ・シアトル・ロサンゼルスの順に並べた時に、正しいものは次のうちどれか、あ〜かの記号で答えよ。<br>あ.123　い.231　う.312　え.132　お.213　か.321', t:'c', o:AK, a:'お',
+  ex:'北から 1シアトル・2サンフランシスコ・3ロサンゼルス。順に並べると<b>2・1・3</b>。'},
+ {id:'9-1-5', label:'⑤', q:'都市8 9 0の数字を、ニューヨーク・ワシントンD.C.・ボストンの順に並べた時に、正しいものは次のうちどれか、あ〜かの記号で答えよ。<br>あ.890　い.908　う.089　え.809　お.980　か.098', t:'c', o:AK, a:'い',
+  ex:'北から 8ボストン・9ニューヨーク・0ワシントンD.C.。順に並べると<b>9・0・8</b>。'},
+ {t:'h', q:'⑥ 都市4 5 6 7はシカゴ・デトロイト・ニューオーリンズ・ヒューストンのいずれかである。それぞれ4 5 6 7から1つ選べ。'},
+ {id:'9-1-6a', label:'ⅰ）', q:'シカゴの位置を示す数字', t:'c', o:['4','5','6','7'], a:'6',
+  ex:'ミシガン湖の南西岸の<b>6</b>がシカゴ。エリー湖とヒューロン湖の間の7はデトロイト（自動車の街）。'},
+ {id:'9-1-6b', label:'ⅱ）', q:'ヒューストンの示す位置', t:'c', o:['4','5','6','7'], a:'4',
+  ex:'メキシコ湾岸の西側（テキサス州）の<b>4</b>がヒューストン。東側の5はミシシッピ川河口のニューオーリンズ。'},
+ {id:'9-1-7', label:'⑦', q:'Xはアメリカ合衆国の州である。州名を答えよ。', t:'w', a:['アラスカ州','アラスカ'],
+  ex:'<b>アラスカ州</b>。1867年にロシアから買い取った。'},
+ {t:'h', q:'(2) 地図2 A〜Eは、ロッキー山脈・シエラネバダ山脈・アパラチア山脈・グレートプレーンズ・プレーリーのいずれかを示している。' + img('q9_map2.jpg','地図2 A〜E')},
+ {id:'9-2-1', label:'①', q:'A〜Eのうちアパラチア山脈・シエラネバダ山脈の順に並べた時に、正しい組み合わせは次のうちどれか。<br>あ.AB　い.BC　う.DE　え.AE　お.DC　か.EA　き.BA　く.EB', t:'c', o:AKU, a:'か',
+  ex:'東部のなだらかな古い山脈<b>E</b>がアパラチア山脈、西海岸近くの<b>A</b>がシエラネバダ山脈。B はロッキー山脈。'},
+ {id:'9-2-2', label:'②', q:'A〜Eのうちプレーリー・グレートプレーンズの順に並べた時に、正しい組み合わせは次のうちどれか。<br>あ.BD　い.DB　う.DE　え.AB　お.BC　か.CB　き.CD　く.DC', t:'c', o:AKU, a:'く',
+  ex:'ロッキー山脈（B）のすぐ東の高原状の大平原<b>C</b>がグレートプレーンズ（乾燥・放牧や小麦）。その東の長い草の草原<b>D</b>がプレーリー（トウモロコシ・小麦）。'},
+ {t:'h', q:'(3) 地図3 A〜Dは、コロラド川・コロンビア川・セントローレンス川・リオグランデ川のいずれかである。' + img('q9_map3.jpg','地図3 河川A〜D・X')},
+ {id:'9-3-1', label:'①', q:'A〜Dのうちコロラド川・コロンビア川の順に並べた時に、正しい組み合わせは次のうちどれか。<br>あ.AB　い.BA　う.AC　え.CA　お.CD　か.BC　き.DA　く.DC', t:'c', o:AKU, a:'い',
+  ex:'南西部を流れてカリフォルニア湾に注ぐ<b>B</b>がコロラド川（グランドキャニオン）。北西部を流れて太平洋に注ぐ<b>A</b>がコロンビア川。'},
+ {id:'9-3-2', label:'②', q:'A〜Dのうちセントローレンス川・リオグランデ川の順に並べた時に、正しい組み合わせは次のうちどれか。<br>あ.AB　い.BA　う.AC　え.CA　お.CD　か.BC　き.DA　く.DC', t:'c', o:AKU, a:'く',
+  ex:'五大湖から大西洋へ流れる<b>D</b>がセントローレンス川。メキシコとの国境になっている<b>C</b>がリオグランデ川。'},
+ {id:'9-3-3', label:'③', q:'Xは北米大陸最大の河川である。河川名を答えよ。', t:'w', a:['ミシシッピ川','ミシシッピー川','ミシシッピ','ミシシッピー'],
+  ex:'<b>ミシシッピ川</b>。ニューオーリンズでメキシコ湾に注ぐ。'},
+ {t:'h', q:'(4) 地図4 A〜Eは、ミシガン湖・エリー湖・スペリオル湖・ヒューロン湖・オンタリオ湖のいずれかである。' + img('q9_map4.jpg','地図4 五大湖A〜E',300)},
+ {id:'9-4-1', label:'①', q:'A〜Eのうちミシガン湖・エリー湖の順に並べた時に、正しい組み合わせは次のうちどれか。<br>あ.AB　い.BA　う.AC　え.CA　お.CD　か.BD　き.DA　く.DC', t:'c', o:AKU, a:'か',
+  ex:'南北に細長く、全体がアメリカにある<b>B</b>がミシガン湖。その東の<b>D</b>がエリー湖。'},
+ {id:'9-4-2', label:'②', q:'A〜Eのうちスペリオル湖・オンタリオ湖の順に並べた時に、正しい組み合わせは次のうちどれか。<br>あ.AB　い.BA　う.AC　え.CA　お.CD　か.BC　き.DA　く.AE', t:'c', o:AKU, a:'く',
+  ex:'いちばん西で最大の<b>A</b>がスペリオル湖、いちばん東の<b>E</b>がオンタリオ湖。Cはヒューロン湖。'},
+ {id:'9-4-3', label:'③', q:'これらの湖は何の影響で形成されたか。次のうちから一つ選べ。<br>あ.プレート移動　い.河川の侵食　う.氷河の侵食　え.火山の爆発によるカルデラ湖', t:'c', o:AE, a:'う',
+  ex:'五大湖は、氷期に北アメリカをおおった大陸氷河が地面を削ってできた<b>氷河湖</b>。'},
+]},
+
+{no:10, title:'ロシア連邦と周辺諸国の地図', lead:'次のロシア連邦と周辺諸国の地図についての設問に答えよ。' + img('q10_map.jpg','ロシア連邦の地図'),
+items:[
+ {t:'h', q:'(1) 地図中XYZの緯線・経線についての次の設問に答えよ。'},
+ {id:'10-1-1', label:'①', q:'Xは次のあ〜えのうちどれにあたるか。　あ.0°　い.東経10°　う.東経20°　え.東経30°', t:'c', o:AE, a:'う',
+  ex:'Xはスカンディナビア半島〜バルト海あたりを通る<b>東経20度</b>。'},
+ {id:'10-1-2', label:'②', q:'Yは次のあ〜えのうちどれにあたるか。　あ.東経50°　い.東経60°　う.東経70°　え.東経80°', t:'c', o:AE, a:'い',
+  ex:'Yはウラル山脈付近を通る<b>東経60度</b>。'},
+ {id:'10-1-3', label:'③', q:'Zは次のあ〜えのうちどれにあたるか。　あ.北緯30°　い.北緯40°　う.北緯50°　え.北緯60°', t:'c', o:AE, a:'い',
+  ex:'Zは日本の秋田県・岩手県（男鹿半島付近）を通る<b>北緯40度</b>。'},
+ {id:'10-2', label:'(2)', q:'地図中あ〜えの経線のうち経度180°線を示すものを一つ選べ。', t:'c', o:AE, a:'い',
+  ex:'経度180度の線はロシアの東の端、チュクチ半島のあたりを通る（日付変更線はこれにほぼ沿う）。正答は<b>い</b>。'},
+ {t:'h', q:'(3) ア〜オの河川の中で、エニセイ川を示すものを(ⅰ)に、アムール川を示すものを(ⅱ)に、ヴォルガ川を示すものを(ⅲ)に答えよ。'},
+ {id:'10-3-1', label:'ⅰ）', q:'エニセイ川', t:'c', o:['ア','イ','ウ','エ','オ'], a:'ウ', ex:'シベリア中央を北の北極海へ流れる<b>ウ</b>。（イはオビ川、エはレナ川）'},
+ {id:'10-3-2', label:'ⅱ）', q:'アムール川', t:'c', o:['ア','イ','ウ','エ','オ'], a:'オ', ex:'中国との国境を流れ、オホーツク海側に注ぐ<b>オ</b>。'},
+ {id:'10-3-3', label:'ⅲ）', q:'ヴォルガ川', t:'c', o:['ア','イ','ウ','エ','オ'], a:'ア', ex:'ヨーロッパ・ロシアを流れカスピ海に注ぐ、ヨーロッパ最長の川<b>ア</b>。'},
+ {id:'10-4', label:'(4)', q:'地図中a b cの国名をa b cの順番で並べたとき、正しいのは次のあ〜かのうちどれか。<br>あ.カザフスタン・ウズベキスタン・タジキスタン　い.ウズベキスタン・キルギス・カザフスタン<br>う.カザフスタン・ウズベキスタン・キルギス　え.ウズベキスタン・トルクメニスタン・キルギス<br>お.カザフスタン・ウズベキスタン・トルクメニスタン　か.ウズベキスタン・カザフスタン・キルギス', t:'c', o:AK, a:'う',
+  ex:'aはロシアの南の広い国<b>カザフスタン</b>、bはその南の<b>ウズベキスタン</b>、cは東の山がちな<b>キルギス</b>。'},
+ {id:'10-5', label:'(5)', q:'ヨーロッパとアジアを分ける自然的境界となっている地図中おの山脈名を答えよ。', t:'w', a:['ウラル山脈','ウラル'],
+  ex:'<b>ウラル山脈</b>。古期造山帯のなだらかな山脈で、鉄鉱石などの資源がある。'},
+ {id:'10-6', label:'(6)', q:'地図中かの湖名を答えよ。', t:'w', a:['バイカル湖','バイカル'],
+  ex:'<b>バイカル湖</b>。世界でいちばん深い湖で、透明度も高い。'},
+ {t:'h', q:'(7) 都市名を答えよ。'},
+ {id:'10-7-1', label:'①', q:'地図中①はフィンランド湾に面した古都である。都市名を答えよ。', t:'w', a:['サンクトペテルブルク','サンクトペテルブルグ','サンクト・ペテルブルク','ペテルブルク'],
+  ex:'<b>サンクトペテルブルク</b>。ロシア帝国の首都だった（ソ連時代はレニングラード）。'},
+ {id:'10-7-2', label:'②', q:'地図中②はこの国の首都である。都市名を答えよ。', t:'w', a:['キーウ','キエフ'],
+  ex:'②はウクライナの首都<b>キーウ</b>（ロシア語読みはキエフ）。'},
+ {id:'10-7-3', label:'③', q:'地図中③は日本海に面した港町である。都市名を答えよ。', t:'w', a:['ウラジオストク','ウラジオストック'],
+  ex:'<b>ウラジオストク</b>。シベリア鉄道の東の終点で、「東方を支配せよ」という意味の名前。'},
+]},
+];
+
+/* ---------- 保存 ---------- */
+const KEY = 'chiri-kakomon-2025-2';
+const store = {
+  get(){ try{ return JSON.parse(localStorage.getItem(KEY)) || {ans:{}, graded:{}}; }catch(e){ return {ans:{}, graded:{}}; } },
+  set(v){ try{ localStorage.setItem(KEY, JSON.stringify(v)); }catch(e){} }
+};
+let state = store.get();
+state.ans = state.ans || {}; state.graded = state.graded || {};
+
+/* ---------- 描画 ---------- */
+const $ = s => document.querySelector(s);
+const allItems = () => EXAM.flatMap(s => s.items.filter(i => i.t !== 'h').map(i => ({...i, sec:s.no})));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function render(){
+  $('#nav').innerHTML = EXAM.map(s => `<a href="#s${s.no}" id="nav${s.no}">${s.no}</a>`).join('');
+  $('#exam').innerHTML = EXAM.map(s => `
+  <section class="big" id="s${s.no}">
+    <h2><span class="no">${s.no}</span>${s.title}</h2>
+    <div class="lead">${s.lead}</div>
+    ${s.items.map(it => it.t === 'h' ? `<div class="qh">${it.q}</div>` : `
+      <div class="q" data-id="${it.id}">
+        <div class="qt"><span class="lbl">${it.label}</span>${it.q}</div>
+        ${it.t === 'c'
+          ? `<div class="opts">${it.o.map(o => `<button class="opt" data-v="${o}">${o}</button>`).join('')}</div>`
+          : `<input class="w" type="text" placeholder="答えを入力" autocomplete="off" autocapitalize="off" spellcheck="false">`}
+        <div class="res"></div>
+      </div>`).join('')}
+    <div class="actions">
+      <button class="btn primary" data-grade="${s.no}">答え合わせ</button>
+      <button class="btn" data-reset="${s.no}">この大問をリセット</button>
+      <span class="secscore" id="ss${s.no}"></span>
+    </div>
+  </section>`).join('');
+
+  // 保存済みの答えを戻す
+  allItems().forEach(it => {
+    const el = document.querySelector(`.q[data-id="${it.id}"]`);
+    const v = state.ans[it.id];
+    if (v == null) return;
+    if (it.t === 'c') el.querySelectorAll('.opt').forEach(b => b.classList.toggle('sel', b.dataset.v === v));
+    else el.querySelector('input').value = v;
+  });
+  EXAM.forEach(s => { if (state.graded[s.no]) grade(s.no, false); });
+  updateScore();
+}
+
+function norm(s){
+  return String(s).normalize('NFKC').replace(/[\s・･.]/g, '').toLowerCase();
+}
+function isRight(it, v){
+  if (v == null || v === '') return false;
+  if (it.t === 'c') return v === it.a;
+  if (it.num){ const d = String(v).normalize('NFKC').match(/\d+/); return !!d && d[0] === it.a[0]; }
+  const n = norm(v);
+  return it.a.some(a => norm(a) === n);
+}
+
+function grade(no, save = true){
+  const sec = EXAM.find(s => s.no === no);
+  let ok = 0, n = 0;
+  sec.items.filter(i => i.t !== 'h').forEach(it => {
+    n++;
+    const el = document.querySelector(`.q[data-id="${it.id}"]`);
+    const v = state.ans[it.id];
+    const r = isRight(it, v);
+    if (r) ok++;
+    if (it.t === 'c'){
+      el.querySelectorAll('.opt').forEach(b => {
+        b.classList.remove('right','wrong');
+        if (b.dataset.v === it.a) b.classList.add('right');
+        else if (b.dataset.v === v) b.classList.add('wrong');
+      });
+    } else {
+      const inp = el.querySelector('input');
+      inp.classList.remove('right','wrong'); inp.classList.add(r ? 'right' : 'wrong');
+    }
+    const res = el.querySelector('.res');
+    const ansText = it.t === 'c' ? it.a : it.a[0];
+    res.innerHTML = `<span class="mk ${r?'o':'x'}">${r ? '○ 正解' : (v ? '× 不正解' : '― 未回答')}</span>正解：<span class="ans">${esc(ansText)}</span><div class="ex">${it.ex}</div>`;
+    res.classList.add('show');
+  });
+  $('#ss'+no).textContent = `${ok} / ${n}`;
+  $('#nav'+no).classList.add('done');
+  if (save){ state.graded[no] = true; store.set(state); }
+  updateScore();
+}
+
+function resetSec(no){
+  const sec = EXAM.find(s => s.no === no);
+  sec.items.forEach(it => delete state.ans[it.id]);
+  delete state.graded[no];
+  store.set(state);
+  render();
+  document.getElementById('s'+no).scrollIntoView();
+}
+
+function updateScore(){
+  const graded = EXAM.filter(s => state.graded[s.no]);
+  if (!graded.length){ $('#score').textContent = '未採点'; return; }
+  let ok = 0, n = 0;
+  graded.forEach(s => s.items.filter(i => i.t !== 'h').forEach(it => { n++; if (isRight(it, state.ans[it.id])) ok++; }));
+  const total = allItems().length;
+  $('#score').textContent = graded.length === EXAM.length ? `得点 ${ok} / ${total}` : `${ok} / ${n}（全${total}問）`;
+}
+
+document.addEventListener('click', e => {
+  const opt = e.target.closest('.opt');
+  if (opt){
+    const q = opt.closest('.q'); const id = q.dataset.id;
+    state.ans[id] = opt.dataset.v; store.set(state);
+    q.querySelectorAll('.opt').forEach(b => b.classList.toggle('sel', b === opt));
+    return;
+  }
+  const g = e.target.closest('[data-grade]'); if (g){ grade(+g.dataset.grade); return; }
+  const r = e.target.closest('[data-reset]'); if (r){ if (confirm('この大問の答えを消しますか？')) resetSec(+r.dataset.reset); return; }
+});
+document.addEventListener('input', e => {
+  if (!e.target.matches('input.w')) return;
+  const id = e.target.closest('.q').dataset.id;
+  state.ans[id] = e.target.value; store.set(state);
+});
+$('#gradeAll').addEventListener('click', () => { EXAM.forEach(s => grade(s.no)); window.scrollTo(0,0); });
+$('#resetAll').addEventListener('click', () => { if (!confirm('すべての答えを消しますか？')) return; state = {ans:{}, graded:{}}; store.set(state); render(); });
+
+render();
+</script>
+</body>
+</html>
